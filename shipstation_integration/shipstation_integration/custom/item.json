@@ -218,46 +218,6 @@
 			"property_type": "Check",
 			"value": "0",
 			"module": "Shipstation Integration"
-		},
-		{
-			"doc_type": "Item",
-			"doctype_or_field": "DocField",
-			"field_name": "item_code",
-			"is_system_generated": 0,
-			"property": "reqd",
-			"property_type": "Check",
-			"value": "1",
-			"module": "Shipstation Integration"
-		},
-		{
-			"doc_type": "Item",
-			"doctype_or_field": "DocField",
-			"field_name": "item_code",
-			"is_system_generated": 0,
-			"property": "hidden",
-			"property_type": "Check",
-			"value": "0",
-			"module": "Shipstation Integration"
-		},
-		{
-			"doc_type": "Item",
-			"doctype_or_field": "DocField",
-			"field_name": "naming_series",
-			"is_system_generated": 0,
-			"property": "hidden",
-			"property_type": "Check",
-			"value": "1",
-			"module": "Shipstation Integration"
-		},
-		{
-			"doc_type": "Item",
-			"doctype_or_field": "DocField",
-			"field_name": "naming_series",
-			"is_system_generated": 0,
-			"property": "reqd",
-			"property_type": "Check",
-			"value": "0",
-			"module": "Shipstation Integration"
 		}
 	],
 	"sync_on_migrate": 1
